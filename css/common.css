@@ -231,6 +231,19 @@ img {
   }
 }
 
+.modal-btn-open {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 100px;
+
+  padding: 12px 26px;
+
+  transition: 300ms ease-out;
+  transition-property: color, background-color, border-color;
+}
+
 .btn-filled {
   background: #fd9222;
   color: #fff;

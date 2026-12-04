@@ -12,6 +12,10 @@
       content="simply chocolate, artisan chocolate, buy chocolate online, dark chocolate bars, milk chocolate, organic sweets, handmade confectionery, chocolate gift sets, gourmet chocolate, cocoa products"
     />
     <title>SimplyChocolate</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css"
+    />
     <!-- fonts -->
     <link rel="icon" href="./images/icons/logo.svg" type="image/xml+svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -639,7 +643,10 @@
               </p>
             </li>
           </ul>
-          <button class="btn btn-outlined secondary" type="button">
+          <button
+            class="btn btn-outlined secondary modal-btn-open"
+            type="button"
+          >
             Leave a review
           </button>
         </div>
@@ -905,5 +912,7 @@
         </form>
       </div>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
+    <script type="module" src="./js/modal.js"></script>
   </body>
 </html>
